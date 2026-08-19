@@ -1,0 +1,7 @@
+applications:
+  - name: jouleops-api
+    memory: 512M
+    instances: 1
+    buildpacks:
+      - python_buildpack
+    command: uvicorn app.main:app --host 0.0.0.0 --port $PORT
